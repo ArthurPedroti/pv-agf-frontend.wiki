@@ -9,7 +9,6 @@
 ---
 
 [PT]
-# Roteiro
 ### Melhorias
 - [ ] Somatorio dos valores (pagina de pagamento)
 - [ ] Validação do valor dos produtos e pagamentos (pagina de pagamento)
