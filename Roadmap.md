@@ -1,5 +1,4 @@
 [ENG]
-# Roadmap
 ### Features
 - [ ] Total sum (payments page)
 - [ ] Validation payment vs products (payments page)
