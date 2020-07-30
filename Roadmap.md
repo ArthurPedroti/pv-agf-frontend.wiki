@@ -28,6 +28,7 @@
 - [x] Total sum (products page)
 - [x] Add contact information to the DB (client page)
 - [ ] Select the group before the products (products page)
+- [ ] Preview at payments automatic mode (payments page)
 
 ---
 
@@ -61,3 +62,4 @@
 - [x] Somatorio de valores (pagina de produtos)
 - [x] Adicionar informações dos contato ao BD (pagina do cliente)
 - [ ] Selecionar grupo antes de selecionar o produto (pagina dos produtos)
+- [ ] Prévia do modelo de pagamento no modo automático (pagina de pagamento)
