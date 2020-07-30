@@ -7,6 +7,8 @@
 - [x] Don't show coupler if coupler isn't selected
 - [x] Put order date on the first item to appear(on confirmation)
 - [x] Pushing groups from CDE
+- [x] Role was required at print
+- [x] Manual payment sum
 
 ### Features
 - [x] Direct synchronization with Protheus
@@ -38,6 +40,8 @@
 - [x] Não mostrar o engate rápido na pagina de confirmação se o engate não for selecionado
 - [x] Colocar a data do pedido como primeira informação na pagina de confirmação
 - [x] Grupo que vinha da empresa CDE ao invés da AGF
+- [x] Cargo essa obrigatório na hora de imprimir
+- [x] Soma dos pagamentos no modo manual
 
 ### Melhorias
 - [x] Sincronização direta com o Protheus
